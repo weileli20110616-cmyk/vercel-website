@@ -1,0 +1,12 @@
+{
+  "name": "xiaoyao-tools-vercel",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.41.1",
+    "nodemailer": "^11.2.0"
+  }
+}
